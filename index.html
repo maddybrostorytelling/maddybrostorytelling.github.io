@@ -1,196 +1,535 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Maddy Bro Storytelling</title>
+<title>Maddy Bro Storytelling</title>
 
-    <meta name="description" content="Maddy Bro Storytelling — Stories, people, learning and experiences.">
+<meta name="description" content="Maddy Bro Storytelling — Stories, people, learning and experiences.">
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-            background: #0b0b0f;
-            color: white;
-            line-height: 1.6;
-        }
+html {
+    scroll-behavior: smooth;
+}
 
-        header {
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            padding: 40px 20px;
-            background:
-                radial-gradient(circle at top, #25253a 0%, #0b0b0f 55%);
-        }
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #071923;
+    color: white;
+    line-height: 1.6;
+}
 
-        .container {
-            max-width: 900px;
-            width: 100%;
-            margin: auto;
-        }
+:root {
+    --blue: #0796c9;
+    --blue-light: #18b9ee;
+    --blue-dark: #062b3a;
+    --white: #ffffff;
+}
 
-        .badge {
-            display: inline-block;
-            padding: 8px 18px;
-            border: 1px solid #555;
-            border-radius: 50px;
-            font-size: 14px;
-            margin-bottom: 25px;
-            color: #ccc;
-        }
+/* NAVIGATION */
 
-        h1 {
-            font-size: clamp(55px, 10vw, 110px);
-            line-height: 0.95;
-            letter-spacing: -5px;
-            margin-bottom: 25px;
-        }
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    background: rgba(3, 24, 33, 0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
 
-        h1 span {
-            display: block;
-            font-size: 0.42em;
-            letter-spacing: 2px;
-            margin-top: 18px;
-            color: #bbb;
-        }
+.logo {
+    font-size: 22px;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
 
-        .tagline {
-            font-size: 20px;
-            color: #aaa;
-            max-width: 650px;
-            margin: 0 auto 40px;
-        }
+.logo span {
+    color: var(--blue-light);
+}
 
-        .buttons {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 12px;
-        }
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+    font-weight: 700;
+}
 
-        .buttons a {
-            text-decoration: none;
-            color: white;
-            border: 1px solid #555;
-            padding: 13px 22px;
-            border-radius: 8px;
-            transition: 0.3s;
-        }
+nav a:hover {
+    color: var(--blue-light);
+}
 
-        .buttons a:hover {
-            background: white;
-            color: black;
-        }
+/* HERO */
 
-        section {
-            padding: 100px 20px;
-            border-top: 1px solid #222;
-        }
+.hero {
+    min-height: 100vh;
+    padding: 130px 7% 70px;
+    display: flex;
+    align-items: center;
+    background:
+        radial-gradient(circle at 75% 35%, rgba(7,150,201,0.55), transparent 35%),
+        linear-gradient(135deg, #041820, #075b79 55%, #0796c9);
+    overflow: hidden;
+}
 
-        h2 {
-            font-size: 42px;
-            margin-bottom: 20px;
-        }
+.hero-content {
+    width: 55%;
+    z-index: 2;
+}
 
-        .about {
-            max-width: 750px;
-            margin: auto;
-            text-align: center;
-        }
+.hero-photo {
+    width: 45%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 
-        .about p {
-            color: #aaa;
-            font-size: 18px;
-        }
+.hero-photo img {
+    width: min(470px, 90%);
+    border-radius: 30px;
+    display: block;
+    box-shadow: 0 30px 80px rgba(0,0,0,0.45);
+    border: 4px solid rgba(255,255,255,0.18);
+}
 
-        footer {
-            padding: 40px 20px;
-            text-align: center;
-            color: #666;
-            border-top: 1px solid #222;
-        }
-    </style>
+.tag {
+    display: inline-block;
+    padding: 9px 18px;
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(60px, 9vw, 120px);
+    line-height: 0.88;
+    letter-spacing: -6px;
+    margin-bottom: 25px;
+}
+
+h1 span {
+    display: block;
+    color: #bceeff;
+    font-size: 0.32em;
+    letter-spacing: 4px;
+    margin-top: 25px;
+}
+
+.hero-text {
+    max-width: 600px;
+    font-size: 21px;
+    color: #e1f7ff;
+    margin-bottom: 35px;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: white;
+    color: #075b79;
+}
+
+.btn-secondary {
+    border: 1px solid rgba(255,255,255,0.5);
+    color: white;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+/* SECTIONS */
+
+section {
+    padding: 100px 7%;
+}
+
+.section-label {
+    color: var(--blue-light);
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+h2 {
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1;
+    margin-bottom: 25px;
+    letter-spacing: -2px;
+}
+
+.section-text {
+    max-width: 750px;
+    color: #b8d5df;
+    font-size: 19px;
+}
+
+/* STORY */
+
+.story {
+    background: #061e29;
+}
+
+.story-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.story-card {
+    padding: 45px;
+    border-radius: 25px;
+    background: linear-gradient(145deg, #0a5068, #063241);
+    border: 1px solid rgba(255,255,255,0.12);
+}
+
+/* PILLARS */
+
+.pillars {
+    background: #0796c9;
+}
+
+.pillars h2 {
+    color: white;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 45px;
+}
+
+.card {
+    padding: 35px;
+    min-height: 220px;
+    border-radius: 20px;
+    background: rgba(0,30,43,0.28);
+    border: 1px solid rgba(255,255,255,0.2);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    background: rgba(0,30,43,0.45);
+}
+
+.card-number {
+    font-size: 14px;
+    font-weight: 900;
+    opacity: 0.7;
+}
+
+.card h3 {
+    font-size: 25px;
+    margin: 20px 0 12px;
+}
+
+.card p {
+    color: #e0f8ff;
+}
+
+/* CONNECT */
+
+.connect {
+    text-align: center;
+    background:
+        radial-gradient(circle at center, #087fa8, #041820 65%);
+}
+
+.connect .section-text {
+    margin: auto;
+}
+
+.socials {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.socials a {
+    padding: 15px 25px;
+    color: white;
+    text-decoration: none;
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 10px;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+.socials a:hover {
+    background: white;
+    color: #075b79;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 35px 7%;
+    text-align: center;
+    background: #03131b;
+    color: #7ea4b2;
+    font-size: 14px;
+}
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+
+    nav {
+        padding: 16px 5%;
+    }
+
+    nav div:last-child {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 120px 6% 70px;
+        text-align: center;
+    }
+
+    .hero-content,
+    .hero-photo {
+        width: 100%;
+    }
+
+    .hero-content {
+        margin-bottom: 50px;
+    }
+
+    .hero-text {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .buttons {
+        justify-content: center;
+    }
+
+    .hero-photo img {
+        width: 80%;
+    }
+
+    section {
+        padding: 75px 6%;
+    }
+
+    .story-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        letter-spacing: -3px;
+    }
+}
+</style>
 </head>
 
 <body>
 
-<header>
-    <div class="container">
+<!-- NAVIGATION -->
 
-        <div class="badge">WELCOME TO MY WORLD</div>
+<nav>
+    <div class="logo">MADDY <span>BRO</span></div>
+
+    <div>
+        <a href="#story">MY STORY</a>
+        <a href="#pillars">WHAT I DO</a>
+        <a href="#connect">CONNECT</a>
+    </div>
+</nav>
+
+
+<!-- HERO -->
+
+<header class="hero">
+
+    <div class="hero-content">
+
+        <div class="tag">WELCOME TO MY WORLD</div>
 
         <h1>
             MADDY BRO
             <span>STORYTELLING 🏆</span>
         </h1>
 
-        <p class="tagline">
-            Stories • People • Learning • Experiences
+        <p class="hero-text">
+            I believe every person, every experience and every moment
+            has a story worth telling.
         </p>
 
         <div class="buttons">
-            <a href="#about">My Story</a>
-            <a href="#connect">Connect With Me</a>
+            <a class="btn btn-primary" href="#story">MY STORY</a>
+            <a class="btn btn-secondary" href="#connect">LET'S CONNECT</a>
         </div>
 
     </div>
+
+    <div class="hero-photo">
+        <img src="profile.png" alt="Maddy Bro">
+    </div>
+
 </header>
 
-<section id="about">
-    <div class="about">
 
-        <h2>My Story</h2>
+<!-- STORY -->
 
-        <p>
-            Welcome to Maddy Bro Storytelling — a space where
-            stories, people, learning and experiences come together.
-        </p>
+<section class="story" id="story">
 
-        <br>
+    <div class="story-grid">
 
-        <p>
-            More stories are coming soon.
-        </p>
+        <div>
+            <div class="section-label">THE JOURNEY</div>
 
-    </div>
-</section>
+            <h2>Stories<br>From Life.</h2>
 
-<section id="connect">
-    <div class="about">
+            <p class="section-text">
+                Maddy Bro Storytelling is my personal space to share
+                stories, experiences, people and the lessons hidden
+                around us.
+            </p>
+        </div>
 
-        <h2>Let's Connect</h2>
+        <div class="story-card">
 
-        <p>
-            Follow my journey across social media.
-        </p>
+            <p class="section-text">
+                From classrooms to workplaces, from people to
+                experiences, I believe stories have the power to make
+                us pause, think and learn.
+            </p>
 
-        <br>
+            <br>
 
-        <div class="buttons">
-
-            <!-- We will add your real social links here -->
-            <a href="#" target="_blank">LinkedIn</a>
-            <a href="#" target="_blank">Instagram</a>
-            <a href="#" target="_blank">YouTube</a>
-            <a href="#" target="_blank">Facebook</a>
+            <p class="section-text">
+                This is where I bring those stories together.
+            </p>
 
         </div>
 
     </div>
+
 </section>
 
+
+<!-- WHAT I DO -->
+
+<section class="pillars" id="pillars">
+
+    <div class="section-label">MY WORLD</div>
+
+    <h2>Stories.<br>People. Learning.</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="card-number">01</div>
+            <h3>STORYTELLING</h3>
+            <p>
+                Stories from life, people and experiences —
+                told in a way that makes you think.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="card-number">02</div>
+            <h3>LEARNING</h3>
+            <p>
+                Ideas, lessons and insights from real-world
+                experiences.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="card-number">03</div>
+            <h3>SPEAKING</h3>
+            <p>
+                Conversations and experiences that connect
+                people and create meaningful learning.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONNECT -->
+
+<section class="connect" id="connect">
+
+    <div class="section-label">FOLLOW THE JOURNEY</div>
+
+    <h2>Let's Connect.</h2>
+
+    <p class="section-text">
+        Follow Maddy Bro Storytelling across social media
+        and be part of the journey.
+    </p>
+
+    <div class="socials">
+
+        <a href="https://www.linkedin.com/in/maddybrostorytelling/"
+           target="_blank">
+            LINKEDIN
+        </a>
+
+        <a href="https://www.instagram.com/maddybrostorytelling"
+           target="_blank">
+            INSTAGRAM
+        </a>
+
+        <a href="https://www.youtube.com/@maddybrostorytelling"
+           target="_blank">
+            YOUTUBE
+        </a>
+
+    </div>
+
+</section>
+
+
 <footer>
-    © 2026 Maddy Bro Storytelling
+    © 2026 Maddy Bro Storytelling · Stories Around Us
 </footer>
 
 </body>
