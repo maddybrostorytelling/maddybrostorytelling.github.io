@@ -261,6 +261,83 @@ h2 {
     color: #e0f8ff;
 }
 
+
+/* BRAND COLLABORATIONS */
+
+.collaborations {
+    background: linear-gradient(145deg, #041820, #07394b 58%, #062b3a);
+}
+
+.collab-intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.collab-card {
+    display: grid;
+    grid-template-columns: minmax(280px, 0.9fr) minmax(300px, 1.1fr);
+    gap: 35px;
+    align-items: center;
+    margin-top: 45px;
+    padding: 28px;
+    border-radius: 24px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.14);
+    box-shadow: 0 24px 70px rgba(0,0,0,0.22);
+}
+
+.collab-video {
+    width: 100%;
+    max-width: 390px;
+    justify-self: center;
+    aspect-ratio: 9 / 16;
+    border: 0;
+    border-radius: 16px;
+    background: #020b10;
+}
+
+.collab-copy .section-label {
+    margin-bottom: 15px;
+}
+
+.collab-copy h3 {
+    font-size: clamp(30px, 4vw, 48px);
+    line-height: 1.05;
+    margin-bottom: 18px;
+}
+
+.collab-copy p {
+    color: #c4dce5;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.collab-brand {
+    display: inline-block;
+    padding: 8px 14px;
+    margin-bottom: 18px;
+    border: 1px solid rgba(24,185,238,0.55);
+    border-radius: 50px;
+    color: #bceeff;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+@media (max-width: 800px) {
+    .collab-card {
+        grid-template-columns: 1fr;
+        padding: 18px;
+    }
+    .collab-video {
+        width: min(100%, 360px);
+    }
+}
+
 /* CONNECT */
 
 .connect {
@@ -375,6 +452,7 @@ footer {
     <div>
         <a href="#story">MY STORY</a>
         <a href="#pillars">WHAT I DO</a>
+        <a href="#collaborations">BRAND COLLABS</a>
         <a href="#connect">CONNECT</a>
     </div>
 </nav>
@@ -489,6 +567,52 @@ footer {
         </div>
 
     </div>
+
+</section>
+
+
+
+<!-- BRAND COLLABORATIONS -->
+
+<section class="collaborations" id="collaborations">
+
+    <div class="collab-intro">
+        <div>
+            <div class="section-label">BRANDS & STORIES</div>
+            <h2>Good Brands.<br>Real Stories.</h2>
+            <p class="section-text">
+                A showcase of brands I have collaborated with,
+                told through real content and experiences.
+            </p>
+        </div>
+    </div>
+
+    <article class="collab-card">
+        <iframe
+            class="collab-video"
+            src="https://www.instagram.com/reel/DdRPzZFBXoV/embed"
+            title="Maddy Bro review for Reshine Services"
+            loading="lazy"
+            allowtransparency="true"
+            allow="encrypted-media; picture-in-picture"
+            scrolling="no">
+        </iframe>
+
+        <div class="collab-copy">
+            <span class="collab-brand">Brand Collaboration 01</span>
+            <h3>Reshine Services</h3>
+            <p>
+                A review featuring Reshine’s vehicle and helmet care range.
+                Watch the reel to see the collaboration and the story behind it.
+            </p>
+            <a class="btn btn-primary"
+               href="https://www.instagram.com/reel/DdRPzZFBXoV/"
+               target="_blank"
+               rel="noopener noreferrer">
+                WATCH THE INSTAGRAM REEL ↗
+            </a>
+        </div>
+    </article>
 
 </section>
 
