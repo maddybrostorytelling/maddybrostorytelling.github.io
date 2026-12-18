@@ -375,6 +375,9 @@ h2 {
 }
 
 .socials a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
     padding: 15px 25px;
     color: white;
     text-decoration: none;
@@ -384,6 +387,11 @@ h2 {
     transition: 0.3s;
 }
 
+.socials svg {
+    width: 21px;
+    height: 21px;
+    flex: 0 0 21px;
+}
 .socials a:hover {
     background: white;
     color: #075b79;
@@ -623,6 +631,46 @@ footer {
         </div>
     </a>
 
+    <a class="collab-card" href="https://www.instagram.com/reel/DdtmWLEvGnp/?dmpr=MW9peGt0cXFzcjk1cA=="
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Watch Maddy Bro's Aplix Apple Services collaboration on Instagram">
+        <img class="collab-poster"
+             src="aplix-apple-services-poster.webp"
+             alt="Maddy Bro with Aplix Apple Services, showcasing Apple products and store services"
+             loading="lazy">
+
+        <div class="collab-copy">
+            <span class="collab-brand">Brand Collaboration 02</span>
+            <h3>Aplix Apple Services</h3>
+            <p>
+                A visit, a real experience and a Maddy Bro review of
+                Aplix’s Apple product sales, service, exchange and accessories.
+            </p>
+            <span class="btn btn-primary">WATCH THE INSTAGRAM REEL ↗</span>
+            <span class="collab-hint">Tap anywhere on this feature to watch the reel.</span>
+        </div>
+    </a>
+
+    <a class="collab-card" href="https://www.instagram.com/reel/DgnCi0_BuN7/?hvrq=M2RhM3V4N2NiM3Jz"
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Watch Maddy Bro's PJ Essence Perfumery collaboration on Instagram">
+        <img class="collab-poster"
+             src="pj-essence-perfumery-poster.webp"
+             alt="Maddy Bro featuring PJ Essence perfume collection"
+             loading="lazy">
+
+        <div class="collab-copy">
+            <span class="collab-brand">Brand Collaboration 03</span>
+            <h3>PJ Essence Perfumery</h3>
+            <p>
+                Discovering signature scents with PJ Essence — a Maddy Bro
+                review of its fragrance collection.
+            </p>
+            <span class="btn btn-primary">WATCH THE INSTAGRAM REEL ↗</span>
+            <span class="collab-hint">Tap anywhere on this feature to watch the reel.</span>
+        </div>
+    </a>
+
 </section>
 
 
@@ -641,19 +689,22 @@ footer {
 
     <div class="socials">
 
-        <a href="https://www.linkedin.com/in/maddybrostorytelling/"
-           target="_blank">
-            LINKEDIN
-        </a>
-
         <a href="https://www.instagram.com/maddybrostorytelling"
-           target="_blank">
+           target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="6" r="1.2" fill="currentColor"/></svg>
             INSTAGRAM
         </a>
 
         <a href="https://www.youtube.com/@maddybrostorytelling"
-           target="_blank">
+           target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg>
             YOUTUBE
+        </a>
+
+        <a href="https://www.linkedin.com/in/maddybrostorytelling/"
+           target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 10v7M7 7v.1M11 17v-7h3v1.2c.5-.9 1.3-1.4 2.4-1.4 2 0 2.6 1.3 2.6 3.2V17h-3v-3.5c0-.9-.2-1.5-1.1-1.5s-1 .7-1 1.5V17z" fill="currentColor"/></svg>
+            LINKEDIN
         </a>
 
     </div>
